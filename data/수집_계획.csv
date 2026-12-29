@@ -1,17 +1,17 @@
 ﻿UCS_대분류,출처,고를_소리_또는_검색어,목표_개수,쓰임,링크,담당,상태,메모
-RAIN,Freesound,"rain, raindrops",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-RAIN,AI Hub 644,자연 > 비,20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-WATER,Freesound,"waves, stream, drip, pour",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-WATER,AI Hub 644,"자연 > 물흐르는 소리, 폭포, 파도 / 생활 > 물내리는소리",20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-WIND,Freesound,"wind, gust",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-WIND,AI Hub 644,자연 > 바람,20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-FIRE,Freesound,"campfire, crackling fire",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-FIRE,AI Hub 644,자연 > 불,20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-BIRDS,Freesound,"songbird, crow, rooster, owl",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-BIRDS,AI Hub 644,"동물 > 닭, 오리, 까마귀, 까치, 산비둘기, 소쩍새, 참새",20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-ANIMALS,Freesound,"dog, cat, cow, frog, insects",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-ANIMALS,AI Hub 644,"동물 > 돼지, 소, 염소, 고라니, 멧돼지, 양서류, 곤충류",20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-VEHICLES,Freesound,"car engine, car pass by, car horn, motorcycle",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-VEHICLES,AI Hub 585,"교통소음 > 자동차 경적·주행음, 이륜자동차 경적·주행음",20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=585,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
-DOORS,Freesound,"door open, door close, knock, creak",30,소리·텍스트·복합 비교,https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
-DOORS,AI Hub 644,생활 > 문여닫는 소리,20,소리만 / 다른 출처 시험,https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+RAIN,Freesound,"rain, raindrops",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+RAIN,AI Hub 644,자연 > 비,10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+WATER,Freesound,"waves, stream, drip, pour",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+WATER,AI Hub 644,"자연 > 물흐르는 소리, 폭포, 파도 / 생활 > 물내리는소리",10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+WIND,Freesound,"wind, gust",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+WIND,AI Hub 644,자연 > 바람,10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+FIRE,Freesound,"campfire, crackling fire",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+FIRE,AI Hub 644,자연 > 불,10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+BIRDS,Freesound,"songbird, crow, rooster, owl",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+BIRDS,AI Hub 644,"동물 > 닭, 오리, 까마귀, 까치, 산비둘기, 소쩍새, 참새",10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+ANIMALS,Freesound,"dog, cat, cow, frog, insects",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+ANIMALS,AI Hub 644,"동물 > 돼지, 소, 염소, 고라니, 멧돼지, 양서류, 곤충류",10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+VEHICLES,Freesound,"car engine, car pass by, car horn, motorcycle",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+VEHICLES,AI Hub 585,"교통소음 > 자동차 경적·주행음, 이륜자동차 경적·주행음",10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=585,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터
+DOORS,Freesound,"door open, door close, knock, creak",40,학습·검증·시험 (24·8·8개),https://freesound.org/,,시작 전,CC0 또는 CC BY만. 원작자 제목과 설명을 함께 기록
+DOORS,AI Hub 644,생활 > 문여닫는 소리,10,"추가시험 (다른 출처, 소리만)",https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=644,,시작 전,본인 계정으로 신청. 검증용(Validation) 파일부터

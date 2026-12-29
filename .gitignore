@@ -1,0 +1,30 @@
+# 음원과 압축 파일은 올리지 않는다
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aif
+*.aiff
+*.m4a
+*.zip
+*.zip.part*
+audio/
+raw/
+
+# 모델과 특징 파일
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+
+# 비밀값과 환경
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 엑셀 임시 파일
+~$*
